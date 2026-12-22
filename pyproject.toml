@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "farsi-eval"
+version = "0.1.0"
+description = "A rigorous, Persian-first evaluation toolkit for language models"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Amirali Asghari" }]
+keywords = ["persian", "farsi", "llm", "evaluation", "benchmark", "nlp"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+farsi-eval = "farsi_eval.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/asghari-it/farsi-eval"
+Repository = "https://github.com/asghari-it/farsi-eval"
+
+[tool.setuptools.packages.find]
+include = ["farsi_eval*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "RUF"]
+# RUF001/RUF002/RUF003 flag Persian/Arabic characters as "ambiguous";
+# in a Persian-first codebase those characters are the product, not typos.
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

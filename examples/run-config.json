@@ -1,0 +1,15 @@
+{
+  "comment": "Sample run configuration. The CLI takes flags; this file documents a typical real-model run. The API key is read from the FARSI_EVAL_API_KEY environment variable, never from this file.",
+  "provider": "openai-compatible",
+  "model": "your-model-name",
+  "base_url": "https://api.openai.com/v1",
+  "dataset": "data/tasks.jsonl",
+  "out": "results",
+  "timeout_seconds": 60,
+  "retries": 2,
+  "pricing_usd_per_1k_tokens": {
+    "prompt": null,
+    "completion": null
+  },
+  "equivalent_command": "farsi-eval run --provider openai-compatible --model your-model-name --out results"
+}

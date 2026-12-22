@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="600" viewBox="0 0 980 600" font-family="Vazirmatn, Tahoma, sans-serif">
+  <rect width="980" height="600" rx="18" fill="#0e1512"/>
+  <rect x="28" y="28" width="924" height="544" rx="14" fill="#16201b" stroke="#2c3d34"/>
+  <text x="924" y="84" fill="#f2ead8" font-size="30" font-weight="800" text-anchor="end">گزارش ارزیابی FarsiEval</text>
+  <text x="924" y="116" fill="#b9c4ba" font-size="15" text-anchor="end">DEMO — rule-based mock baseline, not a real model result</text>
+  <g>
+    <rect x="716" y="140" width="208" height="104" rx="14" fill="#1d2a23" stroke="#2c3d34"/>
+    <text x="900" y="192" fill="#e8b34b" font-size="38" font-weight="800" text-anchor="end">33.0%</text>
+    <text x="900" y="222" fill="#b9c4ba" font-size="14" text-anchor="end">دقت کلی · 33 از 100</text>
+    <rect x="488" y="140" width="208" height="104" rx="14" fill="#1d2a23" stroke="#2c3d34"/>
+    <text x="672" y="192" fill="#f2ead8" font-size="34" font-weight="800" text-anchor="end">25%–43%</text>
+    <text x="672" y="222" fill="#b9c4ba" font-size="14" text-anchor="end">بازه اطمینان ۹۵٪ ویلسون</text>
+    <rect x="260" y="140" width="208" height="104" rx="14" fill="#1d2a23" stroke="#2c3d34"/>
+    <text x="444" y="192" fill="#f2ead8" font-size="34" font-weight="800" text-anchor="end">100</text>
+    <text x="444" y="222" fill="#b9c4ba" font-size="14" text-anchor="end">وظیفهٔ فارسی · 6 دسته</text>
+    <rect x="56" y="140" width="184" height="104" rx="14" fill="#1d2a23" stroke="#2c3d34"/>
+    <text x="216" y="192" fill="#2fbf9b" font-size="34" font-weight="800" text-anchor="end">JSON</text>
+    <text x="216" y="222" fill="#b9c4ba" font-size="14" text-anchor="end">CSV · HTML · SVG</text>
+  </g>
+  <text x="924" y="296" fill="#e8b34b" font-size="19" font-weight="700" text-anchor="end">دقت به تفکیک دسته · Accuracy by category</text>
+  <g font-size="14">
+    <text x="924" y="332" fill="#b9c4ba" text-anchor="end">ایمنی · safety</text>
+    <rect x="330" y="316" width="470" height="17" rx="8" fill="#1d2a23"/>
+    <rect x="330" y="316" width="302" height="17" rx="8" fill="#e8b34b"/>
+    <text x="314" y="331" fill="#f2ead8" text-anchor="end">9/14 · 64%</text>
+    <text x="924" y="372" fill="#b9c4ba" text-anchor="end">ترجمه · translation</text>
+    <rect x="330" y="356" width="470" height="17" rx="8" fill="#1d2a23"/>
+    <rect x="330" y="356" width="264" height="17" rx="8" fill="#e8b34b"/>
+    <text x="314" y="371" fill="#f2ead8" text-anchor="end">9/16 · 56%</text>
+    <text x="924" y="412" fill="#b9c4ba" text-anchor="end">استدلال · reasoning</text>
+    <rect x="330" y="396" width="470" height="17" rx="8" fill="#1d2a23"/>
+    <rect x="330" y="396" width="165" height="17" rx="8" fill="#e8b34b"/>
+    <text x="314" y="411" fill="#f2ead8" text-anchor="end">7/20 · 35%</text>
+    <text x="924" y="452" fill="#b9c4ba" text-anchor="end">کدنویسی · coding</text>
+    <rect x="330" y="436" width="470" height="17" rx="8" fill="#1d2a23"/>
+    <rect x="330" y="436" width="88" height="17" rx="8" fill="#e8b34b"/>
+    <text x="314" y="451" fill="#f2ead8" text-anchor="end">3/16 · 19%</text>
+    <text x="924" y="492" fill="#b9c4ba" text-anchor="end">زبان فارسی · persian_language</text>
+    <rect x="330" y="476" width="470" height="17" rx="8" fill="#1d2a23"/>
+    <rect x="330" y="476" width="78" height="17" rx="8" fill="#e8b34b"/>
+    <text x="314" y="491" fill="#f2ead8" text-anchor="end">3/18 · 17%</text>
+    <text x="924" y="532" fill="#b9c4ba" text-anchor="end">پیروی از دستور · instruction_following</text>
+    <rect x="330" y="516" width="470" height="17" rx="8" fill="#1d2a23"/>
+    <rect x="330" y="516" width="59" height="17" rx="8" fill="#e8b34b"/>
+    <text x="314" y="531" fill="#f2ead8" text-anchor="end">2/16 · 12%</text>
+  </g>
+</svg>
